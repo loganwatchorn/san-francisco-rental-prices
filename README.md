@@ -4,6 +4,21 @@
 
 For someone looking to rent in San Francisco, what are the cheapest neighborhoods, and what's the cheapest month to sign?
 
+## Result
+
+### San Francisco Rental Price Analysis by Zip Code and Month
+
+#### Non-Normalized ZORI Heatmap
+![San Francisco Rental Prices by Zip Code and Month](price-per-month.jpg)
+
+This heatmap shows the absolute ZORI (Zillow Observed Rent Index) values for each zip code by month. Zip codes are sorted by average yearly ZORI (cheapest at top, most expensive at bottom). The color scale is set so that a ZORI of 4000 is the most red.
+
+#### Normalized ZORI Heatmap
+![San Francisco Rental Prices by Zip Code and Month (Normalized)](price-per-month-normalized.jpg)
+
+This heatmap shows ZORI scores normalized from 0 to 1 within each zip code, providing a better view of seasonal rental price variations for each neighborhood. This helps identify the best months to sign a lease in each area.
+
+
 ## Dataset
 
 The relevant data is in san-francisco-zori-by-zip-code.csv
@@ -33,3 +48,4 @@ Each of the columns named after a date contain ZORI scores for that date. "ZORI"
 5. Generate a new heatmap where the ZORI scores are normalized from 0 to 1 within each Zip code. This will give us a better view into per-month rental prices for each neighborhood.
 6. Change the color scale of the non-normalized heatmap so that a ZORI of 4000 is the most red.
 7. I've moved all of the data files to a directory called `data`. The file names have not changed. Please alter any python scripts to reflect this change.
+8. Display the jpg files in the result section of this README file.
